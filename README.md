@@ -45,7 +45,6 @@ pbe_uso_ia/
 - Buscar usuário por ID.
 - Atualizar usuários.
 - Excluir usuários.
-- Realizar login.
 
 ### Registros de Uso de IA
 - Cadastrar registros de uso de IA.
